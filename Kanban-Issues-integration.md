@@ -1,0 +1,2 @@
+I figured out how to integrate the Issues list with the Kanban board.  It turns out to be just as easy to enter items into Issues and them add them to Kanban than to add them to Kanban and have them back fill.  Here is a post by the folks at GitHub for anyone interested in the details.
+https://help.github.com/en/github/managing-your-work-on-github/adding-issues-and-pull-requests-to-a-project-board
